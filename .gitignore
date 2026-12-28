@@ -1,0 +1,5 @@
+views/
+models/*.blend
+models/*.blend1
+*.log
+.DS_Store
